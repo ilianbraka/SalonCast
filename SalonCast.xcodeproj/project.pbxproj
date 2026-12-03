@@ -1,0 +1,39 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  000000000000000000000028 = { isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "App.m"; sourceTree = "<group>"; };
+  000000000000000000000029 = { isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "Browser.m"; sourceTree = "<group>"; };
+  00000000000000000000002A = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SharedURL.swift"; sourceTree = "<group>"; };
+  00000000000000000000002B = { isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Browser.h"; sourceTree = "<group>"; };
+  00000000000000000000002C = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+  00000000000000000000002D = { isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "media.js"; sourceTree = "<group>"; };
+  00000000000000000000002E = { isa = PBXFileReference; lastKnownFileType = text.json; path = "filters.json"; sourceTree = "<group>"; };
+  000000000000000000000032 = { isa = PBXBuildFile; fileRef = 000000000000000000000028; };
+  000000000000000000000033 = { isa = PBXBuildFile; fileRef = 000000000000000000000029; };
+  000000000000000000000034 = { isa = PBXBuildFile; fileRef = 00000000000000000000002A; };
+  000000000000000000000037 = { isa = PBXBuildFile; fileRef = 00000000000000000000002D; };
+  000000000000000000000038 = { isa = PBXBuildFile; fileRef = 00000000000000000000002E; };
+  000000000000000000000001 = { isa = PBXProject; attributes = { LastUpgradeCheck = 1600; }; buildConfigurationList = 000000000000000000000008; compatibilityVersion = "Xcode 14.0"; developmentRegion = fr; knownRegions = (fr, en, Base); mainGroup = 000000000000000000000003; packageReferences = (00000000000000000000000F); productRefGroup = 000000000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000002); };
+  000000000000000000000002 = { isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000009; buildPhases = (00000000000000000000000C, 00000000000000000000000D, 00000000000000000000000E); buildRules = (); dependencies = (); name = SalonCast; productName = SalonCast; packageProductDependencies = (000000000000000000000010); productReference = 000000000000000000000006; productType = "com.apple.product-type.application"; };
+  000000000000000000000003 = { isa = PBXGroup; children = (000000000000000000000004, 000000000000000000000005); sourceTree = "<group>"; };
+  000000000000000000000004 = { isa = PBXGroup; children = (000000000000000000000028, 000000000000000000000029, 00000000000000000000002A, 00000000000000000000002B, 00000000000000000000002C, 00000000000000000000002D, 00000000000000000000002E); path = App; sourceTree = "<group>"; };
+  000000000000000000000005 = { isa = PBXGroup; children = (000000000000000000000006); name = Products; sourceTree = "<group>"; };
+  000000000000000000000006 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = SalonCast.app; sourceTree = BUILT_PRODUCTS_DIR; };
+  000000000000000000000008 = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000014, 000000000000000000000015); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  000000000000000000000009 = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000016, 000000000000000000000017); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  00000000000000000000000C = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000032, 000000000000000000000033, 000000000000000000000034); runOnlyForDeploymentPostprocessing = 0; };
+  00000000000000000000000D = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000011); runOnlyForDeploymentPostprocessing = 0; };
+  00000000000000000000000E = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (000000000000000000000037, 000000000000000000000038); runOnlyForDeploymentPostprocessing = 0; };
+  00000000000000000000000F = { isa = XCRemoteSwiftPackageReference; repositoryURL = "https://github.com/googlecast/google-cast-ios-sdk"; requirement = { kind = exactVersion; version = 4.8.6; }; };
+  000000000000000000000010 = { isa = XCSwiftPackageProductDependency; package = 00000000000000000000000F; productName = GoogleCastDynamic; };
+  000000000000000000000011 = { isa = PBXBuildFile; productRef = 000000000000000000000010; };
+  000000000000000000000014 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; CLANG_ENABLE_OBJC_ARC = YES; CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; GCC_OPTIMIZATION_LEVEL = 0; }; name = Debug; };
+  000000000000000000000015 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; CLANG_ENABLE_OBJC_ARC = YES; CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0;  }; name = Release; };
+  000000000000000000000016 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = SalonCast; PRODUCT_BUNDLE_IDENTIFIER = fr.saloncast.lecteur; CODE_SIGN_STYLE = Automatic; INFOPLIST_FILE = App/Info.plist; TARGETED_DEVICE_FAMILY = 1; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; }; name = Debug; };
+  000000000000000000000017 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = SalonCast; PRODUCT_BUNDLE_IDENTIFIER = fr.saloncast.lecteur; CODE_SIGN_STYLE = Automatic; INFOPLIST_FILE = App/Info.plist; TARGETED_DEVICE_FAMILY = 1; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; }; name = Release; };
+ };
+ rootObject = 000000000000000000000001;
+}

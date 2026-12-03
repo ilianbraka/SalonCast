@@ -24,7 +24,7 @@ jobs:
           set -eu
           app="$RUNNER_TEMP/SalonCastBuild/Build/Products/Release-iphoneos/SalonCast.app"
           plutil -lint "$app/Info.plist"
-          lipo -verify_arch arm64 "$app/SalonCast"
+          lipo "$app/SalonCast" -verify_arch arm64
           test -f "$app/Frameworks/GoogleCast.framework/GoogleCast"
           test -f "$app/media.js"
           test -f "$app/filters.json"
